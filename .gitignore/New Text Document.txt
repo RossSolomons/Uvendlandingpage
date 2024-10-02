@@ -1,0 +1,26 @@
+# System files
+.ntuser.dat.LOG1
+ntuser.dat.LOG2
+ntuser.ini
+NTUSER.DAT
+NTUSER.DAT*
+
+# Directories
+AppData/
+Downloads/
+OneDrive/
+Saved Games/
+Searches/
+Videos/
+
+# Visual Studio Code settings
+.vscode/
+
+# Ignore all files with specific extensions
+TransactionLog.txt
+requirements.txt
+saved_transactions.txt
+test_transactions.txt
+
+# Ignore the entire test directory
+test/
